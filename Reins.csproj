@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>reins.ico</ApplicationIcon>
+    <Authors>ikmodl</Authors>
+    <Company>ikmodl</Company>
+    <Product>Reins</Product>
+    <Description>Windows 11 Power Mode Switcher</Description>
+    <Copyright>Copyright © 2026 ikmodl</Copyright>
+    <Version>0.0.1</Version>
+    <FileVersion>0.0.0.1</FileVersion>
+    <AssemblyVersion>0.0.0.1</AssemblyVersion>
+    <InformationalVersion>0.0.1</InformationalVersion>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="reins.ico" />
+    <EmbeddedResource Include="bal.ico" />
+    <EmbeddedResource Include="leaf.ico" />
+  </ItemGroup>
+</Project>
